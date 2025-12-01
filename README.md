@@ -8,7 +8,7 @@ Cybersecurity-minded development | Node.js | MongoDB | DevOps | OWASP Prevention
 
 ---
 
-### 🚀 Tech Stack
+### Tech Stack
 
 #### 🔹 Frontend + Secure UI
 - HTML5 · CSS3 · JavaScript · UI/UX · Responsive Design
@@ -31,7 +31,7 @@ Cybersecurity-minded development | Node.js | MongoDB | DevOps | OWASP Prevention
 
 ---
 
-### 🧩 Featured Projects
+###  Featured Projects
 
 | Project | Description | Stack |
 |--------|-------------|------|
@@ -43,7 +43,7 @@ Cybersecurity-minded development | Node.js | MongoDB | DevOps | OWASP Prevention
 
 ---
 
-### 📫 Connect with Me
+###  Connect with Me
 
 📧 Email: **Ghalafahad20001@gmail.com**  
 🔗 LinkedIn: [linkedin.com/in/ghala-alhazza](https://www.linkedin.com/in/ghala-alhazza-88251129a)  
